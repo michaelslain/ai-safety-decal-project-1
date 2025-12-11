@@ -2,9 +2,11 @@
 
 **Introduction to AI Safety (Stat 198) - Final Project**
 
-**Author:** Michael Slain  
-**Date:** December 10, 2025  
-**Model Used:** GPT-4
+Author: Michael Slain
+
+Date: December 10, 2025
+
+Model Used: GPT-4
 
 ---
 
@@ -243,14 +245,17 @@ Each debate round takes about 10 to 15 seconds. Total runtime is roughly 60 to 9
 
 ### Troubleshooting
 
-**Issue:** `ModuleNotFoundError: No module named 'openai'`  
-**Solution:** Activate the virtual environment and run `pip install -r requirements.txt`.
+#### ModuleNotFoundError: No module named 'openai'
 
-**Issue:** `openai.AuthenticationError`  
-**Solution:** Check that your `.env` file exists and contains a valid OpenAI API key.
+Activate the virtual environment and run `pip install -r requirements.txt`.
 
-**Issue:** Rate limit errors  
-**Solution:** The script includes automatic delays between API calls. But if you hit rate limits, wait a few minutes and try again.
+#### openai.AuthenticationError
+
+Check that your `.env` file exists and contains a valid OpenAI API key.
+
+#### Rate limit errors
+
+The script includes automatic delays between API calls. But if you hit rate limits, wait a few minutes and try again.
 
 ---
 
